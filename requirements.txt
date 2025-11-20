@@ -1,0 +1,10 @@
+# OCR项目依赖包 - 异步版本
+
+# PDF处理
+PyMuPDF>=1.23.0
+
+# HTTP客户端
+httpx>=0.25.0
+
+# 异步文件IO
+aiofiles>=23.2.1
